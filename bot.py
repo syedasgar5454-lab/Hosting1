@@ -56,12 +56,12 @@ def InlineKeyboardButton(text: str = "", **kwargs):
 # ==============================================================================
 # 1. BOT CONFIGURATION & CONSTANTS
 # ==============================================================================
-BOT_TOKEN = os.getenv("9244046444:AAH12HWstWqazPg3EkJJ37GxRjnia1kiITo", "....").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "....").strip()
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN environment variable is required. Set a NEW token from BotFather.")
 BOT_USERNAME = ".."
 # Apna Telegram numeric ID yahan daalo (ya host ke env variable ADMIN_ID me set karo)
-ADMIN_ID = int(os.getenv("7097654045", "........"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "........"))
 ADMIN_CONTACT = "@ANMOLX92"
 
 # --- Sukisu UPI Gateway (instant unique-amount payments) ---
